@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/image-comparison-slider-add-on)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/image-comparison-slider-add-on.svg)](https://vaadin.com/directory/component/image-comparison-slider-add-on)
-[![Build Status](https://jenkins.flowingcode.com/job/ImageComparisonSlider-addon/badge/icon)](https://jenkins.flowingcode.com/job/image-comparison-slider-addon)
+[![Build Status](https://github.com/FlowingCode/ImageComparisonSliderAddon/actions/workflows/maven.yml/badge.svg)](https://github.com/FlowingCode/ImageComparisonSliderAddon/actions/workflows/maven.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/image-comparison-slider-add-on)](https://vaadin.com/directory/component/image-comparison-slider-add-on)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/org.vaadin.addons.flowingcode/image-comparison-slider-addon)
 
@@ -44,7 +44,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/ImageComparisonSliderAddon/packages) (`https://maven.pkg.github.com/FlowingCode/ImageComparisonSliderAddon`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
